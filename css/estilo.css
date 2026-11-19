@@ -1,0 +1,215 @@
+/* CSS externo do site Pugs Burguer */
+/* classes = usadas em varios lugares / ids = coisas unicas da pagina */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f0e8;
+    color: #333;
+}
+
+/* cabecalho */
+#cabecalho {
+    background-color: #3d2314;
+    color: #fff;
+    padding: 15px 20px;
+    text-align: center;
+}
+
+#cabecalho h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.slogan {
+    margin: 5px 0 0 0;
+    font-size: 14px;
+    color: #e8c39e;
+}
+
+/* menu de navegacao */
+.menu {
+    background-color: #5c3317;
+    padding: 10px;
+    text-align: center;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #ffcc66;
+    text-decoration: underline;
+}
+
+/* conteudo principal */
+.conteudo {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #d4c4b0;
+}
+
+.conteudo h2 {
+    color: #5c3317;
+    border-bottom: 2px solid #c4783a;
+    padding-bottom: 5px;
+}
+
+.conteudo h3 {
+    color: #3d2314;
+}
+
+/* destaque da home */
+.destaque {
+    background-color: #fff3e0;
+    border: 1px solid #e0b070;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.btn {
+    background-color: #c4783a;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #a35f2a;
+}
+
+/* imagens */
+.img-restaurante {
+    width: 100%;
+    max-width: 500px;
+    border: 2px solid #5c3317;
+    display: block;
+    margin: 10px 0;
+}
+
+figure {
+    margin: 15px 0;
+    text-align: center;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #666;
+    font-style: italic;
+}
+
+.galeria-item {
+    display: inline-block;
+    width: 28%;
+    margin: 1%;
+    vertical-align: top;
+    text-align: center;
+}
+
+.galeria-item img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border: 2px solid #5c3317;
+    background-color: #eee;
+}
+
+/* cardapio */
+.categoria {
+    margin-bottom: 25px;
+}
+
+.item-cardapio {
+    border-bottom: 1px dotted #ccc;
+    padding: 8px 0;
+}
+
+.preco {
+    color: #8b4513;
+    font-weight: bold;
+}
+
+.promocao {
+    background-color: #ffe8cc;
+    padding: 8px;
+    border-left: 4px solid #c4783a;
+}
+
+/* tabela */
+#tabela-horarios {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+#tabela-horarios th {
+    background-color: #5c3317;
+    color: #fff;
+    padding: 8px;
+    border: 1px solid #3d2314;
+}
+
+#tabela-horarios td {
+    padding: 8px;
+    border: 1px solid #ccc;
+    text-align: center;
+}
+
+#tabela-horarios caption {
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #5c3317;
+}
+
+/* formulario */
+.formulario label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 95%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #aaa;
+}
+
+.formulario textarea {
+    height: 100px;
+}
+
+.formulario .btn {
+    margin-top: 15px;
+}
+
+#msg-erro {
+    color: red;
+    font-weight: bold;
+}
+
+/* rodape */
+#rodape {
+    background-color: #3d2314;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 13px;
+}
+
+#rodape a {
+    color: #ffcc66;
+}
