@@ -17,6 +17,15 @@ body {
     text-align: center;
 }
 
+/* logo do restaurante */
+.logo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    border: 3px solid #f1c40f;
+    margin-bottom: 8px;
+}
+
 #cabecalho h1 {
     margin: 0;
     font-size: 32px;
